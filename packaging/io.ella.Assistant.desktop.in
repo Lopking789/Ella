@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Ella
+GenericName=AI Assistant
+Comment=Native private and cloud AI desktop assistant
+TryExec=@CMAKE_INSTALL_FULL_BINDIR@/ella-ui
+Exec=@CMAKE_INSTALL_FULL_BINDIR@/ella-ui
+Icon=io.ella.Assistant
+Terminal=false
+Categories=Utility;
+Keywords=AI;Assistant;Chat;Voice;Coding;Local;Llama;
+StartupNotify=true
+StartupWMClass=io.ella.Assistant
+X-GNOME-UsesNotifications=true
